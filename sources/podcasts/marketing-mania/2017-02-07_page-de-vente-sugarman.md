@@ -17,7 +17,7 @@ Pour vendre un produit ennuyeux et imparfait : casser l'attente, raconter l'hist
 ## Points clés
 - Pour trouver un angle, il faut étudier les vieilles lettres de vente : l'impression et l'envoi coûtaient cher, une seule page devait convertir, et les copywriters étaient donc plus ingénieux.
 - Le produit (1983) : un thermostat avec un nom ridicule (« Magicstat »), sans écran digital, face à des marques établies.
-- **Titre** : « Magic Baloney » (« foutaise magique »). « Vous allez adorer comment nous avons détesté ce thermostat jusqu'à ce que quelque chose d'incroyable arrive. »
+- **Titre** : « Magic Baloney » (« foutaise magique »). Accroche du type « on détestait ce thermostat, jusqu'à la surprise ».
 - **Les 3 leviers de Sugarman** :
   1. **Rupture de schéma (pattern interrupt)** : un catalogue qui démolit son propre produit, c'est l'inverse de ce qu'on attend, et ça pique l'intérêt.
   2. **Storytelling** : quand le produit n'est pas intéressant, on raconte l'histoire de sa découverte (« on trouvait ça nul... jusqu'à la révélation »). Ça ouvre une boucle de curiosité.

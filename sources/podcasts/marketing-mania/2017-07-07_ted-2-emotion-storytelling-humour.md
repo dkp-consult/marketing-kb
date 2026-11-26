@@ -17,7 +17,7 @@ La logique convainc sur le moment, mais ne motive pas et ne reste pas. Il faut d
 ## Points clés
 - Chris Anderson : la logique convainc parfois, mais sans motivation, l'argument est vite oublié. La raison doit être renforcée par des outils qui rendent la conclusion désirable.
 - **Le messager compte, de façon irrationnelle** : un sondage du HuffPost sur l'assurance santé universelle. 82 % des démocrates la soutiennent si on la présente comme une idée d'Obama, 46 % si on la présente comme une idée de Trump (et l'inverse chez les républicains).
-- « Le savoir ne peut pas être poussé dans un cerveau, il doit être tiré de l'intérieur. » Il faut d'abord la **permission** du public, donc désarmer sa méfiance.
+- Le savoir se tire de l'intérieur plutôt qu'il ne se pousse dans un cerveau : il faut d'abord la **permission** du public, donc désarmer sa méfiance.
 - **Commencer par une anecdote personnelle qui montre ses faiblesses**, pas son génie. Brené Brown raconte qu'on n'osait pas l'appeler « chercheuse » sur un flyer de peur que personne ne vienne.
 - « La mort d'un homme est une tragédie, celle d'un million est une statistique » : les chiffres ne restent pas, les histoires si.
 - **Steven Pinker** (le déclin de la violence) : ses statistiques sont oubliées en 10 secondes. Ce qui reste, ce sont ses **images mentales** (le chat brûlé vif au Moyen Âge) et ses scénarios concrets (deux hommes armés qui ont peur l'un de l'autre, pour illustrer « l'état de nature »).

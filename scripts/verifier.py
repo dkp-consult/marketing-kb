@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: MIT
 """Vérifie les liens entre couches, remplit les concepts des sources, régénère pratique/matrice.md."""
 import re, sys
 from pathlib import Path
