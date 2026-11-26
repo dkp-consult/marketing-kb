@@ -1,0 +1,5 @@
+.DS_Store
+# Transcripts bruts : jamais versionnés (droit d'auteur)
+**/transcripts/
+**/raw/
+*.vtt
